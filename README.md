@@ -24,7 +24,7 @@
 <img width="1218" height="637" alt="image" src="https://github.com/user-attachments/assets/17513481-5da1-40ae-9c86-599f931bba64" />
 
 2. node server.js
-<img width="1219" height="638" alt="image" src="https://github.com/user-attachments/assets/b771c4b2-2b5f-4f69-a225-8607f90e6985" />\
+<img width="1219" height="638" alt="image" src="https://github.com/user-attachments/assets/b771c4b2-2b5f-4f69-a225-8607f90e6985" />
 
 3. 開啟新的CMD後打npm start (記得還是要先cd web_2)
 
