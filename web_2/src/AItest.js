@@ -1,5 +1,3 @@
-// src/AItest.js (請用此版本替換整個檔案)
-
 import React, { useState, useEffect, useRef } from 'react'; 
 import axios from 'axios'; 
 import './App.css'; // 確保導入了你的 CSS 檔案

@@ -1,4 +1,3 @@
-// apiService.js (請替換 getFlightSchedules 函數)
 require('dotenv').config();
 const axios = require('axios');
 const ACCESS_KEY = process.env.AVIATIONSTACK_KEY;
